@@ -31,16 +31,14 @@ Read the full [vision](docs/VISION.md).
 
 ## How it works
 
-```mermaid
-flowchart LR
-  A[Pick an idea<br>and add notes] --> B[Claude asks what<br>only you know]
-  B --> C[Claude writes<br>the article]
-  C --> D[It appears<br>on the site]
-  D --> E[You read<br>and edit]
-  E --> F[You paste it into<br>Medium and publish]
-  F --> G[Mark as posted]
-  R([Daily reminder]) -.-> D
-```
+1. **Pick an idea** and add rough notes.
+2. **Claude asks** what only you know.
+3. **Claude writes the article**, and it appears on the site by itself.
+4. **You read it** and change what you like.
+5. **You paste it into Medium** and press publish.
+6. **Mark it as posted**, and today's square turns green.
+
+If nothing is posted by the time you choose, a daily reminder suggests what to finish.
 
 The site doesn't call any AI service. [Claude Code](https://claude.com/claude-code), opened in this folder,
 does the writing and saves plain files. The site watches those files and updates by itself.
@@ -87,7 +85,7 @@ skips days when you've already posted. If Windows notifications are off, it open
 ## How it's built
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph PC[Your PC]
     CC[Claude Code] -->|writes| F[(content folder<br>JSON and Markdown)]
     S[server.mjs] <-->|reads and saves| F
