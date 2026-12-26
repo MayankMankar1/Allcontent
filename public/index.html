@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Content Automation</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2311734f'/><path d='M9 22V10l7 8 7-8v12' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <a class="brand" href="#/ideas">Content Automation</a>
+    <nav aria-label="Main">
+      <a href="#/ideas" data-nav="ideas">Ideas <span class="n" id="n-ideas"></span></a>
+      <a href="#/articles" data-nav="articles">Articles <span class="n" id="n-articles"></span></a>
+    </nav>
+    <section class="remind" aria-labelledby="remind-h">
+      <h2 id="remind-h">Daily reminder</h2>
+      <div class="remind-row">
+        <input type="time" id="remind-time" aria-label="Reminder time">
+        <button class="switch" id="remind-on" role="switch" aria-checked="false" aria-label="Daily reminder" disabled><i></i></button>
+      </div>
+      <p id="remind-note"></p>
+      <button class="link" id="remind-test">Show me one now</button>
+    </section>
+  </aside>
+  <div class="body">
+    <header class="today" id="today"></header>
+    <main id="main" tabindex="-1"></main>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/vendor/marked.js"></script>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

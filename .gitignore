@@ -1,0 +1,11 @@
+# Your own ideas, notes, drafts and settings. This repository is public.
+/content/
+
+# Made while running
+reminder.log
+*.tmp
+node_modules/
+
+# Private settings
+.env*
+.claude/settings.local.json

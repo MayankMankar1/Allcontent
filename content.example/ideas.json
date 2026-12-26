@@ -1,0 +1,49 @@
+[
+  {
+    "n": 1,
+    "title": "The Bug That Took a Week and One Line to Fix",
+    "project": "Side project",
+    "type": "Bug story",
+    "angle": "Everything looked fine and nothing crashed. The cause was one missing setting.",
+    "why": "Most developers have had this week, and one clear cause makes it easy to read.",
+    "ask": ["Who noticed it first?", "What did you try before you found it?", "Do you have before and after pictures?"],
+    "notes": "",
+    "status": "picked",
+    "top": true
+  },
+  {
+    "n": 2,
+    "title": "What My Side Project Really Costs Each Month",
+    "project": "Side project",
+    "type": "Numbers",
+    "angle": "Every bill for a small app, including the ones you forgot about.",
+    "why": "Real costs are rare and useful to other people building alone.",
+    "ask": ["What do you pay for today?", "Which cost surprised you?"],
+    "notes": "",
+    "status": "new",
+    "top": true
+  },
+  {
+    "n": 3,
+    "title": "The Feature I Left Out on Purpose",
+    "project": "Side project",
+    "type": "Opinion",
+    "angle": "People asked for it. You said no, and you still think that was right.",
+    "why": "A clear opinion gives people something to answer.",
+    "ask": ["Who asked for it?", "Would anything change your mind?"],
+    "notes": "",
+    "status": "new"
+  },
+  {
+    "n": 4,
+    "title": "What I Learned Joining a Team Halfway Through",
+    "project": "Work",
+    "type": "Lesson",
+    "angle": "Finding your way around a project other people started.",
+    "why": "Most articles are about starting fresh. Most real work isn’t.",
+    "ask": ["What confused you most in the first week?"],
+    "notes": "",
+    "status": "new",
+    "check": "This is about a team. Check with them before you post it."
+  }
+]
